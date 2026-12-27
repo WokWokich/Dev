@@ -5,11 +5,11 @@ are copied into a project.
 
 ## Layout
 
-    core/    pip package wokwokich-dev (shared library)
-    src/     canonical scripts — copied from here into projects
-    dev/     what was copied into this project (result of `scripts init`)
+    Core/       pip package wokwokich-dev (shared library)
+    Upstream/   scripts to copy
+    dev/        dev tools
 
-`core/` is installed once. `src/` is the scripts repository. `dev/` is the
+`Core/` is installed once. `Upstream/` is the scripts repository. `dev/` is the
 working copy inside a specific project — edit it freely.
 
 ## Install
@@ -20,7 +20,7 @@ Then, in a project:
 
     scripts init
 
-`scripts init` clones `src/` into `~/.local/share/dev-scripts/` (if not
+`scripts init` clones `Upstream/` into `~/.local/share/dev-scripts/` (if not
 already there) and copies `Scripts/*` into `./dev/Scripts/`. It does not
 touch `Scripts.toml` or `Created/`.
 
@@ -34,7 +34,7 @@ left as they were.
 ## Scripts
 
 Each script lives in `dev/Scripts/<Group>/<Name>/` and has an entry point
-`Name.sh`. Full list — in `src/Scripts/` or via `scripts list`.
+`Name.sh`. Full list — in `Upstream/Scripts/` or via `scripts list`.
 
 The entry point finds `Dev/.venv/bin/python` (if present) and runs
 `main.py` through it. Otherwise — system `python3`.
@@ -46,11 +46,11 @@ JSON reports, and progress UI. Import:
 
     from wokwokich.dev import caps, log, progress
 
-See [core/README.md](core/README.md) for details.
+See [Core/README.md](Core/README.md) for details.
 
 ## Development
 
-    .venv/bin/pip install --editable ./core
+    .venv/bin/pip install --editable ./Core
     cd dev/Scripts/CI && ./ci.sh all      # build + twine check
     cd dev/Scripts/CI && ./ci.sh test     # upload to TestPyPI
 
