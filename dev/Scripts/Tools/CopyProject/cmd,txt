@@ -1,0 +1,9 @@
+all
+
+/home/vanya/Files/Projects/Python/Dev/main/Scripts/Tools/CopyProject/CopyProject.sh  --config /home/vanya/Files/Projects/Python/Dev/dev/Scripts/Tools/CopyProject/Templates/CopyMain.conf
+
+
+core
+
+
+/home/vanya/Files/Projects/Python/Dev/main/Scripts/Tools/CopyProject/CopyProject.sh  --config /home/vanya/Files/Projects/Python/Dev/dev/Scripts/Tools/CopyProject/Templates/CopyCore.conf

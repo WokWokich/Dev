@@ -1,0 +1,5 @@
+repo=https://github.com/godotengine/godot-docs.git
+ref=master
+commit=unknown-run-vendor.sh
+fetched=unknown
+docs_version=4.x

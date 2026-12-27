@@ -1,0 +1,5 @@
+repo=https://github.com/tksuns12/maac.git
+ref=main
+commit=unknown-run-vendor.sh
+fetched=unknown
+docs_version=1.0

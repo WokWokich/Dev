@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# venv
+.venv/
+
+# build artifacts
+core/dist/
+core/build/
+
+# secrets
+.pypirc
+.env*
+*.token
+
+# OS
+.DS_Store
+Thumbs.db
+
+# project output
+dev/Created/

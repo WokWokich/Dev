@@ -1,0 +1,6 @@
+[Global]
+OutputRoot = "dev/Created"
+CopyMode = "auto"
+
+[Script.Tools.CopyProject]
+SizeLimit = 1000000
