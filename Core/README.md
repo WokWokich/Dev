@@ -7,7 +7,7 @@ paths, clipboard, atomic IO, structured reports, and progress UI.
 
     pip install wokwokich-dev
 
-Requires Python 3.11+ (uses `tomllib`). No third-party dependencies.
+Requires Python 3.14+ (uses `tomllib`). No third-party dependencies.
 
 ## Quick start
 
